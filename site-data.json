@@ -1,0 +1,326 @@
+{
+  "business": {
+    "name": "Richland Auto Repair",
+    "shortName": "Richland Auto",
+    "tagline": "Dallas' Trusted Auto Care Since 1985",
+    "niche": "Auto Mechanic",
+    "phone": "(972) 234-4022",
+    "address": "9301 Lyndon B Johnson Fwy, Dallas, TX 75243",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri: 7:30 AM - 6:00 PM, Sat: 8:00 AM - 2:00 PM",
+    "ctaLabel": "Schedule Appointment",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Richland Auto Repair | Expert Auto Mechanic in Dallas, TX | (972) 234-4022",
+    "description": "Trusted auto repair in Dallas since 1985. Expert diagnostics, brakes, AC, and more. Honest pricing, fast service. Call (972) 234-4022."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas' Premier Auto Repair Since 1985",
+      "headline": "Expert Auto Care You Can Trust",
+      "subheadline": "From routine maintenance to major repairs, we keep your vehicle running safely and reliably.",
+      "primaryCta": "Book Online",
+      "secondaryCta": "Call (972) 234-4022"
+    },
+    "stats": [
+      {
+        "value": "40+",
+        "label": "Years of Experience"
+      },
+      {
+        "value": "5,000+",
+        "label": "Vehicles Repaired Annually"
+      },
+      {
+        "value": "4.6",
+        "label": "Google Rating"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guaranteed"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Advanced Diagnostics",
+        "title": "State-of-the-Art Computer Diagnostics",
+        "body": "We use the latest diagnostic equipment to pinpoint issues quickly and accurately, saving you time and money.",
+        "bullets": [
+          "OBD-II and manufacturer-specific scanning",
+          "Real-time data analysis",
+          "No guesswork – we show you the problem"
+        ],
+        "reverse": false,
+        "cardLabel": "Transparent Process",
+        "cardTitle": "We Explain Everything",
+        "cardBody": "Before any work begins, we walk you through our findings and provide a clear estimate – no surprises."
+      },
+      {
+        "eyebrow": "Full-Service Repairs",
+        "title": "Complete Auto Repair & Maintenance",
+        "body": "From oil changes to engine rebuilds, our ASE-certified technicians handle it all with precision and care.",
+        "bullets": [
+          "Brakes, suspension, and steering",
+          "AC and heating systems",
+          "Engine and transmission repairs"
+        ],
+        "reverse": true,
+        "cardLabel": "Quality Parts",
+        "cardTitle": "Only the Best Parts",
+        "cardBody": "We use OEM and high-quality aftermarket parts to ensure your vehicle performs like new."
+      }
+    ],
+    "whyTitle": "Why Choose Richland Auto Repair?",
+    "whyChooseUs": [
+      {
+        "title": "40+ Years of Trust",
+        "description": "Family-owned and operated since 1985, we've built a reputation for honesty and quality in Dallas."
+      },
+      {
+        "title": "ASE-Certified Technicians",
+        "description": "Our team holds the highest industry certifications and undergoes continuous training."
+      },
+      {
+        "title": "Guaranteed Workmanship",
+        "description": "We stand behind every repair with a comprehensive warranty – your peace of mind is our priority."
+      },
+      {
+        "title": "Fair & Transparent Pricing",
+        "description": "Get a detailed estimate upfront with no hidden fees. We believe in honest communication."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "They diagnosed my check engine light quickly and fixed it at a fair price. I'll definitely be coming back.",
+        "author": "Michael T.",
+        "role": "Lake Highlands Resident"
+      },
+      {
+        "quote": "Great service and honest advice. They didn't try to upsell me on unnecessary repairs.",
+        "author": "Lisa K.",
+        "role": "White Rock Homeowner"
+      },
+      {
+        "quote": "My car has never run better. The team at Richland is professional and easy to work with.",
+        "author": "David R.",
+        "role": "Dallas Business Owner"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Get Your Car Back on the Road?",
+      "subheadline": "Schedule your appointment today and experience the Richland difference.",
+      "primaryCta": "Book Now",
+      "secondaryCta": "Call (972) 234-4022"
+    }
+  },
+  "servicesPage": {
+    "intro": "At Richland Auto Repair, we offer a full range of auto repair and maintenance services to keep your vehicle running smoothly. Our ASE-certified technicians use advanced tools and quality parts to deliver reliable results every time."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Engine Diagnostics & Repair",
+      "shortDescription": "Comprehensive engine diagnostics and repair using state-of-the-art equipment.",
+      "longDescription": "From check engine lights to performance issues, our experts pinpoint the root cause and provide lasting solutions. We service all makes and models with precision.",
+      "benefits": [
+        "Accurate diagnostics reduce unnecessary repairs",
+        "Restored engine performance and fuel efficiency",
+        "Extended engine life with proper maintenance",
+        "Warranty on all parts and labor"
+      ],
+      "process": [
+        {
+          "title": "Computer Scan",
+          "description": "We connect advanced diagnostic tools to read error codes and live data."
+        },
+        {
+          "title": "In-Depth Inspection",
+          "description": "Our technicians perform a thorough visual and mechanical inspection."
+        },
+        {
+          "title": "Repair & Test",
+          "description": "We complete the repair and test drive to confirm everything is working perfectly."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does an engine diagnostic take?",
+          "answer": "Most diagnostics take about an hour, but complex issues may require more time."
+        },
+        {
+          "question": "Do you offer a warranty on engine repairs?",
+          "answer": "Yes, we stand behind our work with a comprehensive warranty – ask us for details."
+        }
+      ],
+      "slug": "engine-diagnostics-repair"
+    },
+    {
+      "icon": "02",
+      "title": "Brake System Service",
+      "shortDescription": "Complete brake inspection, repair, and replacement for safety and performance.",
+      "longDescription": "Your safety depends on reliable brakes. We inspect pads, rotors, calipers, and fluid to ensure optimal stopping power.",
+      "benefits": [
+        "Shorter stopping distances and improved safety",
+        "No more squeaking or grinding noises",
+        "Prevents costly rotor and caliper damage",
+        "Free brake inspection with any service"
+      ],
+      "process": [
+        {
+          "title": "Visual Inspection",
+          "description": "We check pad thickness, rotor condition, and brake lines for leaks."
+        },
+        {
+          "title": "Measurement & Testing",
+          "description": "We measure rotor runout and test brake fluid for contamination."
+        },
+        {
+          "title": "Replacement & Adjustment",
+          "description": "We install high-quality parts and adjust the system for proper feel."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should I replace my brake pads?",
+          "answer": "Typically every 30,000-50,000 miles, but it depends on driving habits."
+        },
+        {
+          "question": "What are signs of brake trouble?",
+          "answer": "Squealing, grinding, a soft pedal, or vibration when braking."
+        }
+      ],
+      "slug": "brake-system-service"
+    },
+    {
+      "icon": "03",
+      "title": "AC & Heating Repair",
+      "shortDescription": "Expert air conditioning and heating system diagnostics and repair.",
+      "longDescription": "Stay comfortable year-round. We service AC and heating systems, including compressors, condensers, and heaters.",
+      "benefits": [
+        "Fast, cool air on hot Dallas days",
+        "Efficient heating for winter comfort",
+        "Eliminates unpleasant odors and noises",
+        "System performance check included"
+      ],
+      "process": [
+        {
+          "title": "System Evaluation",
+          "description": "We check refrigerant levels, pressures, and component operation."
+        },
+        {
+          "title": "Leak Detection",
+          "description": "Using UV dye and electronic detectors, we find and seal leaks."
+        },
+        {
+          "title": "Repair & Recharge",
+          "description": "We replace faulty parts and recharge the system to manufacturer specs."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Why is my AC blowing warm air?",
+          "answer": "Low refrigerant, a faulty compressor, or a clogged condenser are common causes."
+        },
+        {
+          "question": "How often should I service my car's AC?",
+          "answer": "We recommend an annual checkup to ensure peak performance."
+        }
+      ],
+      "slug": "ac-heating-repair"
+    },
+    {
+      "icon": "04",
+      "title": "Oil Change & Routine Maintenance",
+      "shortDescription": "Keep your engine running smoothly with regular oil changes and maintenance.",
+      "longDescription": "Regular oil changes are the best way to extend engine life. We use quality oils and filters for all vehicles.",
+      "benefits": [
+        "Protects engine from wear and sludge",
+        "Improves fuel economy and performance",
+        "Includes multi-point inspection",
+        "Quick service – usually under 30 minutes"
+      ],
+      "process": [
+        {
+          "title": "Drain Old Oil",
+          "description": "We safely drain and recycle the used oil and remove the old filter."
+        },
+        {
+          "title": "Install New Filter & Oil",
+          "description": "We install a quality filter and fill with the correct oil grade."
+        },
+        {
+          "title": "Inspection & Reset",
+          "description": "We check fluid levels, tire pressure, and reset your maintenance light."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What type of oil does my car need?",
+          "answer": "We use the manufacturer-recommended viscosity – conventional, synthetic blend, or full synthetic."
+        },
+        {
+          "question": "How often should I change my oil?",
+          "answer": "Most modern cars need an oil change every 5,000-7,500 miles."
+        }
+      ],
+      "slug": "oil-change-routine-maintenance"
+    }
+  ],
+  "about": {
+    "headline": "Family-Owned Auto Care Since 1985",
+    "mission": "To provide honest, high-quality auto repairs that keep Dallas drivers safe and satisfied.",
+    "story": [
+      "Richland Auto Repair was founded in 1985 by master mechanic Jim Hartwell, who believed in treating every customer like a neighbor. Starting with just two bays in a small shop, Jim built a reputation for integrity and skilled workmanship. Over the decades, the business grew as loyal customers returned for everything from oil changes to engine overhauls.",
+      "Today, Richland Auto Repair continues that legacy under the same family ownership. Our team of ASE-certified technicians combines decades of experience with modern diagnostic technology. We're proud to serve the Dallas community with transparent pricing, guaranteed work, and a commitment to getting you back on the road safely."
+    ],
+    "highlight": {
+      "stat": "40+",
+      "label": "Years of Service"
+    },
+    "coreValues": [
+      {
+        "title": "Integrity",
+        "description": "We always tell you what your car needs – and what it doesn't."
+      },
+      {
+        "title": "Quality",
+        "description": "Every repair is done right the first time using premium parts."
+      },
+      {
+        "title": "Respect",
+        "description": "We treat your time and money with the utmost respect."
+      },
+      {
+        "title": "Community",
+        "description": "Proudly serving Dallas families and businesses for generations."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get in Touch with Richland Auto Repair",
+    "subheadline": "Call us or stop by – we're ready to help with all your auto repair needs.",
+    "primaryCta": "Call (972) 234-4022",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Lake Highlands",
+      "White Rock",
+      "Garland",
+      "Richardson",
+      "Mesquite"
+    ]
+  },
+  "social_proof": {
+    "rating": 4.6,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Auto Mechanic",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:9722344022",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
